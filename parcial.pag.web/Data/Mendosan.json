@@ -1,0 +1,39 @@
+{
+  "empresa": "Mendosan",
+  "descripcion": "Soluciones sanitarias y ambientales en Mendoza.",
+  "servicios": [
+    {
+      "nombre": "Baños Químicos",
+      "descripcion": "Alquiler y mantenimiento completo de baños químicos.",
+      "imagen": "imagenes/baño-quimico-1-removebg-preview.png",
+      "link": "baños.html"
+    },
+    {
+      "nombre": "Hidrojet",
+      "descripcion": "Desobstrucción de cañerías con agua a alta presión.",
+      "imagen": "imagenes/hidro2.png",
+      "link": "hidro.html"
+    },
+    {
+      "nombre": "Desagotes",
+      "descripcion": "Desagote de fosas y cámaras sépticas con camiones atmosféricos.",
+      "imagen": "imagenes/desagotefot.png",
+      "link": "desagotes.html"
+    }
+  ],
+  "contacto": {
+    "telefono": "+54 261 6943547",
+    "correo": "info@mendosan.com",
+    "direccion": "Calle Terrada, Luján, Mendoza"
+  },
+  "testimonios": [
+    {
+      "texto": "Excelente servicio, rápidos y confiables.",
+      "autor": "Juan Pérez"
+    },
+    {
+      "texto": "Muy buena atención al cliente, recomendados.",
+      "autor": "Laura Gómez"
+    }
+  ]
+}

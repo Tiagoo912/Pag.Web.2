@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mendosan</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <header class="bg-green-700 text-white p-4 flex justify-between items-center shadow">
+    
+   <div>
+    <a href="index.html" >
+     <img src="imagenes/logo.png" class="h-40" alt="Logo Mendosan" />
+     </a>
+    </div>
+
+    <nav class="flex space-x-6 text-lg font-semibold">
+      <a href="baños.html" class="hover:underline">BAÑOS</a>
+      <a href="Hidro.html" class="hover:underline">HIDROJET</a>
+      <a href="Desagotes.html" class="hover:underline">DESAGOTES</a>
+      <a href="contactos.html" class="hover:underline">CONTACTOS</a>
+    </nav>
+  </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+<main class="max-w-4xl mx-auto mt-10 p-8 bg-white rounded-xl shadow-lg">
+    <form class="space-y-6">
+
+    
+      <div>
+        <label class="block font-semibold mb-1" for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" class="w-full border border-gray-300 rounded p-3" placeholder="ej: jose Sosa" required />
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block font-semibold mb-1" for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" class="w-full border border-gray-300 rounded p-3" placeholder="Ej: +54 261 1234567" required />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1" for="email">Email</label>
+          <input type="email" id="email" name="email" class="w-full border border-gray-300 rounded p-3" placeholder="Ej: contacto@email.com" required />
+        </div>
+      </div>
+
+      
+      <div>
+        <label class="block font-semibold mb-1" for="servicio">Tipo de servicio</label>
+        <select id="servicio" name="servicio" class="w-full border border-gray-300 rounded p-3" required>
+          <option value="" disabled selected>Seleccionar una opción</option>
+          <option value="baños">Baños Químicos</option>
+          <option value="hidrojet">Hidrojet</option>
+          <option value="desagote">Desagotes</option>
+        </select>
+      </div>
+
+
+
+      <div>
+        <label class="block font-semibold mb-1" for="direccion">Dirección del servicio</label>
+        <input type="text" id="direccion" name="direccion" class="w-full border border-gray-300 rounded p-3" placeholder="Ej: Calle 123, localidad" />
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block font-semibold mb-1" for="fecha">Fecha del evento o servicio</label>
+          <input type="date" id="fecha" name="fecha" class="w-full border border-gray-300 rounded p-3" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1" for="cantidad">Cantidad aproximada (baños, metros, etc.)</label>
+          <input type="number" id="cantidad" name="cantidad" class="w-full border border-gray-300 rounded p-3" min="1" />
+        </div>
+      </div>
+      
+      <div>
+        <label class="block font-semibold mb-1" for="comentarios">Comentarios adicionales</label>
+        <textarea id="comentarios" name="comentarios" class="w-full border border-gray-300 rounded p-3" rows="4" placeholder="Especificaciones, horarios, observaciones..."></textarea>
+      </div>
+
+    
+      <div class="text-center">
+        <button type="submit" class="bg-green-700 text-white font-bold py-3 px-6 rounded hover:bg-green-800 transition">Enviar solicitud</button>
+      </div>
+    </form>
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer class="bg-green-700 text-white py-10 px-6 w-full mt-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="text-left">
+        <h3 class="text-xl font-bold mb-2">Somos:</h3>
+        <p class="text-sm mb-4">Mendosan, soluciones sanitarias y ambientales a tu alcance.</p>
+        <img src="imagenes/logo.png" alt="Mendosan Logo" class="h-14" />
+      </div>
+      <div class="text-left">
+        <h3 class="text-xl font-bold mb-2">Contacto</h3>
+        <ul class="space-y-2 text-sm">
+          <li>📞 <a href="https://wa.me/542616943547" target="_blank" class="hover:underline">WhatsApp: +54 261 694 3547</a></li>
+          <li>📍 <a href="https://www.google.com/maps/place/Calle+Terrada,+Luján+de+Cuyo,+Mendoza" target="_blank" class="hover:underline">Calle Terrada, Luján, Mendoza</a></li>
+          <li>✉️ <a href="mailto:info@mendosan.com" class="hover:underline">info@mendosan.com</a></li>
+          <li>📷 <a href="https://www.instagram.com/mendosan.mza" target="_blank" class="hover:underline">Instagram: @mendosan.mza</a></li>
+        </ul>
+      </div>
+      <div class="text-left">
+        <h3 class="text-xl font-bold mb-2">Navegación</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:underline">Inicio</a></li>
+          <li><a href="baños.html" class="hover:underline">Baños</a></li>
+          <li><a href="hidro.html" class="hover:underline">Hidrojet</a></li>
+          <li><a href="desagotes.html" class="hover:underline">Desagotes</a></li>
+          <li><a href="#contacto" class="hover:underline">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+
+
